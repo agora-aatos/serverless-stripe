@@ -6,7 +6,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/aatos-app/serverless-stripe"
+    "url": "https://github.com/agora-aatos/serverless-stripe"
   },
   "description": "Serverless plugin for managing Stripe webhooks.",
   "author": "Aatos",
